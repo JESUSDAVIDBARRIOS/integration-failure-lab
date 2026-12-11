@@ -1,0 +1,7 @@
+[
+  {"id": "item_001", "name": "Cedar", "status": "active"},
+  {"id": "item_002", "name": "Maple", "status": "active"},
+  {"id": "item_003", "name": "Birch", "status": "pending"},
+  {"id": "item_004", "name": "Ash", "status": "active"},
+  {"id": "item_005", "name": "Willow", "status": "archived"}
+]
