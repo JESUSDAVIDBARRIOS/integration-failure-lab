@@ -1,6 +1,6 @@
 # Integration Failure Lab
 
-A local-only mock provider API and webhook sender for exercising integration code without provider accounts, credentials, or third-party dependencies. Requires Python 3.10+.
+A developer sandbox for exercising API integrations against realistic provider behavior, without provider accounts, credentials, or third-party runtime dependencies. It provides a mock API and webhook sender for testing pagination, rate limits, delays, failures, duplicate or out-of-order events, and signature verification. Requires Python 3.10+.
 
 ## Start in under a minute
 
